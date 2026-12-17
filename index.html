@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>CSUN Campus Map</title>
+
+        <link rel="stylesheet" href="styles.css">
+        <script src="config.js" defer></script>
+        <script src="app.js" defer></script>
+    </head>
+
+    <body>
+        <header class="masthead">
+            <div class="wrap">
+                <h1>Campus Map</h1>
+                <p class="campus">California State University, Northridge</p>
+                <p>Double-click the requested location on the map.</p>
+            </div>
+        </header>
+
+        <main class="wrap">
+            <dl class="stats">
+                <div><dt>Round</dt><dd id="round">—</dd></div>
+                <div><dt>Score</dt><dd id="score">0 / 5</dd></div>
+                <div><dt>Time</dt><dd id="time">0:00</dd></div>
+                <div><dt>Best</dt><dd id="best">—</dd></div>
+            </dl>
+
+            <section class="game quiz-layout" aria-label="Campus map quiz">
+                <div class="prompt">
+                    <div>
+                        <p class="eyebrow" id="phase">GET READY</p>
+                        <h2 id="target" tabindex="-1">Find five campus locations</h2>
+                        <p id="feedback" role="status">Select Start quiz to begin.</p>
+
+                        <ol id="answer-history" aria-label="Completed guesses"></ol>
+
+                        <button id="action" type="button" disabled>
+                            Start quiz
+                        </button>
+                    </div>
+                </div>
+
+                <div class="map-frame">
+                    <div id="map" aria-label="Map of CSUN"></div>
+                    <div class="map-message" id="map-message">
+                        <p id="map-status" role="status">Loading Google Maps…</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </body>
+</html>

@@ -1,0 +1,81 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+}
+
+.wrap {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.masthead {
+    padding: 16px 0;
+    background-color: #9d1717;
+    color: white;
+}
+
+.stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 12px;
+    background-color: white;
+}
+
+.stats dd {
+    margin: 4px 0 0;
+    font-weight: bold;
+}
+
+.quiz-layout {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    background-color: white;
+}
+
+.prompt {
+    padding: 16px;
+}
+
+#feedback[data-result="correct"] {
+    color: darkgreen;
+}
+
+#feedback[data-result="wrong"] {
+    color: darkred;
+}
+
+#action {
+    padding: 8px 12px;
+}
+
+.map-frame {
+    position: relative;
+    min-width: 0;
+}
+
+/* Google Maps needs a height to display. */
+#map {
+    height: 500px;
+}
+
+.map-message {
+    position: absolute;
+    inset: 0;
+    padding: 16px;
+    background-color: #eee;
+    text-align: center;
+}
+
+.map-message[hidden] {
+    display: none;
+}
+
+/* Stack the quiz and map on smaller screens. */
+@media (max-width: 700px) {
+    .quiz-layout {
+        grid-template-columns: 1fr;
+    }
+}
